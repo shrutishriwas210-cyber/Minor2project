@@ -1,2 +1,2 @@
 # Minor2project
-Network traffic analysis and inCsident investigation using PECAP 
+Network traffic analysis and incident investigation using PECAP 
